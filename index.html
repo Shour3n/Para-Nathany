@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posso ser seu namorado? ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Rosas animadas -->
+    <div class="rosas" id="rosas"></div>
+
+    <!-- Tela 1 -->
+    <div class="container active" id="tela1">
+    <div class="card">
+        <div class="content">
+        <img src="https://media.tenor.com/Jloq3y4mk8kAAAAj/amor-love.gif" class="gif-img">
+        <h1>Posso ser seu namorado? ❤️</h1>
+        <div class="btn">
+            <a href="#" onclick="mostrar('tela3')">Sim</a>
+            <a href="#" onclick="mostrar('tela2')">Não</a>
+        </div>
+        </div>
+    </div>
+    </div>
+
+    <!-- Tela 2 -->
+    <div class="container" id="tela2">
+    <div class="card">
+        <div class="content">
+        <img src="https://media.tenor.com/zRE7Gy9leiYAAAAi/snoopy-cry.gif" class="gif-img">
+        <h1>Ah… diga que sim 🥺</h1>
+        <div class="btn">
+            <a href="#" onclick="mostrar('tela3')">Está bem</a>
+            <a id="btn-aleatorio" href="#">Não</a>
+        </div>
+        </div>
+    </div>
+    </div>
+
+    <!-- Tela 3 -->
+    <div class="container" id="tela3">
+    <div class="card">
+        <div class="content">
+        <img src="https://media.tenor.com/uwhXxe8VQ_gAAAAm/snoopy.webp" class="gif-img">
+        <h1>SIM! 💖</h1>
+        <div class="btn">
+            <a href="#" onclick="mostrar('tela4')">Continuar</a>
+        </div>
+        </div>
+    </div>
+    </div>
+
+    <!-- Tela 4 -->
+    <div class="container" id="tela4">
+    <div class="card">
+        <div class="content">
+        <img src="https://media.tenor.com/oQ4nx-q7desAAAAi/snoopy-cute.gif" class="gif-img">
+        <h1>Te amo muito ❤️</h1>
+        <p>Obrigado por dizer que sim ✨</p>
+        <div class="btn">
+            <a href="#" onclick="mostrar('tela5')">Ler carta 💌</a>
+            <a href="#" onclick="mostrar('tela1')">Fechar</a>
+        </div>
+        </div>
+    </div>
+    </div>
+
+    <!-- Tela 5 - Carta -->
+    <div class="container" id="tela5">
+    <div class="card">
+        <div class="content carta">
+        <h1>💌 Para você</h1>
+        <p style="text-align: right; font-size: 14px; margin-top: -10px;">São Bento do Una, 3 de Abril de 2026</p>
+        <p>
+            Querida Nathany, <br><br>
+            Desde que você apareceu na minha vida, tudo começou a fazer mais sentido. 
+            Seu jeito, seu sorriso, até as coisas mais simples quando envolvem você ficam especiais pra mim. 
+            Eu não sei explicar direito, mas é como se, aos poucos, você tivesse mudado algo aqui dentro, 
+            de um jeito leve e verdadeiro. E hoje eu só tenho uma certeza: eu gosto de você de verdade, 
+            e quero cuidar disso, cuidar de você e viver tudo isso ao seu lado.
+            <br><br>
+            Com amor e carinho, <br>
+            —Alan
+        </p>
+        <br>
+        <p style="text-align:center; font-size:16px; margin-bottom:15px;"> Meu amor por você começou desde:</p>
+        <p id="counter" style="text-align:center; font-size:16px; color:#cc0033; margin-bottom:15px;"></p>
+
+        <div class="btn">
+            <a href="N.html" onclick="mostrar('tela1')">Clique aqui</a>
+            <a href="#" onclick="mostrar('tela1')">Fechar</a>
+        </div>
+        </div>
+    </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
